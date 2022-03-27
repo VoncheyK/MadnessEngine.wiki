@@ -1,6 +1,6 @@
 
 
-## Currently available variables are:
+## Song Variables:
 
 `curSpeed` - Current scroll speed of the song. Can be used to update or display scroll speed!
 
