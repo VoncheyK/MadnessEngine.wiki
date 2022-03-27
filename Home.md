@@ -7,6 +7,9 @@ HSCRIPT: https://lib.haxe.org/p/hscript/
 Any page states with `[HSCRIPT]` is deticated to hscript!
 
 ## CREATING A HSCRIPT
+
+`PS: Tutorial has an example script, but it just traces text and tracing is for source console only (sorry).`
+
 To add a hscript you have to goto the scripts folder
 
 `[On Source] Assets > Preload > Scripts`
