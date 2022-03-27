@@ -2,8 +2,14 @@
 
 ## Song Variables
 
-`curSpeed` - Current scroll speed of the song. Can be used to update or display scroll speed!
+1. `Speed` - Current scroll speed of the song. Can be used to update or display scroll speed!
 
-`curBPM` - Current bpm of the song. Can be used to update or display bpm!
+1. `BPM` - Current bpm of the song. Can be used to update or display bpm!
 
-`curSong` - Current name of the song. Can be used to display the name of the song!
+1. `SongName` - Current name of the song. Can be used to display the name of the song!
+
+## Rhythm Shit Variables?
+
+1. `curStep` - Current step. Can be used to keep stuff in rhythm, changing the variable does nothing lol!
+
+1. `curBeat` - Current beat. Can be used to keep stuff in rhythm, changing the variable does nothing lol!
