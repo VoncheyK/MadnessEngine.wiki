@@ -16,6 +16,6 @@ To create a hscript you have to goto the scripts folder
 
 `[On Compiled] Assets > Scripts`
 
-and then create a script with the name of the song you want the script to be executed on.
+and then create a script with the name of "script", there can only be one script (sorry), but you can add "SongName" with an if statement in the script for different songs.
 
 DISCLAIMER: SCRIPT'S EXTENSION HAS TO BE HSCRIPT ELSE IT WILL BE IGNORED!
