@@ -8,7 +8,7 @@
 
 1. `SongName` - Current name of the song. Can be used to display the name of the song!
 
-## Rhythm Shit Variables?
+## Song Rhythm Variables
 
 1. `curStep` - Current step. Can be used to keep stuff in rhythm, changing the variable does nothing lol!
 
@@ -25,3 +25,9 @@
 `playerStrums` - The strums of the player.
 
 `cpuStrums` - The strums of the opponent.
+
+## Hud / Object Variables
+
+`scoreTxt` - Well the score text. (I dont think it works lol)
+
+### PS: EVERYTHING IS CASE SENSITIVE!
