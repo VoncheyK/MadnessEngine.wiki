@@ -13,3 +13,15 @@
 1. `curStep` - Current step. Can be used to keep stuff in rhythm, changing the variable does nothing lol!
 
 1. `curBeat` - Current beat. Can be used to keep stuff in rhythm, changing the variable does nothing lol!
+
+## Object Variables
+
+`dad` - Opponent
+
+`bf` - Boyfriend
+
+`gf` - Girlfriend
+
+`playerStrums` - The strums of the player.
+
+`cpuStrums` - The strums of the opponent.
