@@ -10,3 +10,5 @@
 `onBeatHit()` - Ran when a beat is hit!
 
 `onStepHit()` - Ran when a step is hit!
+
+# **-- EVERYTHING HAS TO BE CASE SENSITIVE! (BESIDES ARGS!)--**
