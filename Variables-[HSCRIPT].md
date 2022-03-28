@@ -30,4 +30,4 @@
 
 `scoreTxt` - Well the score text. (I dont think it works lol)
 
-### PS: EVERYTHING IS CASE SENSITIVE!
+**# -- EVERYTHING HAS TO BE CASE SENSITIVE! --**
