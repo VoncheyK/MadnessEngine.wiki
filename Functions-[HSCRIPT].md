@@ -11,4 +11,6 @@
 
 `onStepHit()` - Ran when a step is hit!
 
+`openCoolLink('anylinkyouwant');` - will open any link you put there! (Please no rickroll ugh) 
+
 # **-- EVERYTHING HAS TO BE CASE SENSITIVE! (BESIDES ARGS!)--**
