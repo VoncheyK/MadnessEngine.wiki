@@ -13,4 +13,6 @@
 
 `openCoolLink('anylinkyouwant');` - will open any link you put there! (Please no rickroll ugh) 
 
+`Sys.exit('value 0 to 1');` - Auto crash lol idk what you will use this for but kinda sus
+
 # **-- EVERYTHING HAS TO BE CASE SENSITIVE! (BESIDES ARGS!)--**
